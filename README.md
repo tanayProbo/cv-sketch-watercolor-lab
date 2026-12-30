@@ -3,6 +3,7 @@
 ![OpenCV](https://img.shields.io/badge/OpenCV-4.8%2B-5C3EE8?logo=opencv&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-00C853?logo=github)](https://tanayprobo.github.io/cv-sketch-watercolor-lab/)
 
 > **Multi-style artistic studio featuring pencil sketch, color sketch, and watercolor stylization.**
 
@@ -13,6 +14,13 @@ Category: **Computational Photography & Geometry**
 - Uses OpenCV's built-in non-photorealistic rendering suite
 - Instant switching between Pencil Sketch, Color Sketch, and Watercolor
 - Clean single-file CLI for batch photos or live webcam
+
+
+## Live Web Deployment
+
+Run directly in your browser (webcam, image upload, or built-in animated demo — zero install):
+
+👉 **https://tanayprobo.github.io/cv-sketch-watercolor-lab/**
 
 ## Installation
 
